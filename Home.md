@@ -1,6 +1,6 @@
 Welcome to the SynchronizingPointclouds wiki!
 
-Pages:
-My Process <br>
-Weakly Update
-Notes
+Pages: <br>
+[[My Process]] <br>
+[[Weakly Updates]] <br>
+[[Notes]] <br>
