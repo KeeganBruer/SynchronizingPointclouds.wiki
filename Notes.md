@@ -1,5 +1,5 @@
 [RETURN](Home)<br><br>
-<p align="center">
-<h1>Notes</h1>
-</p>
+
+<h1 align="center">Notes</h1>
+
 ### 9/12:
