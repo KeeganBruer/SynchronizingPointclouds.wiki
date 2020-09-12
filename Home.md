@@ -1,6 +1,6 @@
 Welcome to the SynchronizingPointclouds wiki!
 
 Pages: <br>
-[My Process](My Process) <br>
+[Replicate My Process](My_Process) <br>
 [Weekly Updates](Weekly_Updates) <br>
 [Notes](Notes) <br>
